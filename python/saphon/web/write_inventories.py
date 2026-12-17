@@ -64,21 +64,22 @@ def writeLocal(saphonData, htmlDir, loc):
   featInfo = saphonData.featInfo
   metalang = loc.metalang_code
 
-  inventoryHead = """
+  inventoryHead = """<html lang="%s">
   <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+  <title>%%s</title>
   <link rel="stylesheet" type="text/css" href="../../inv.css" />
   </head>
   <body>
-  """
+  """ % metalang
 
   # Create a file for our own use that contains all inventories.
   foMaster = open(htmlDir+'/'+metalang+'/inv/master.html', 'w')
-  foMaster.write(inventoryHead)
+  foMaster.write(inventoryHead % 'SAPhon')
 
   for lang in saphonData.lang_:
     fo = open(htmlDir+'/'+metalang+'/inv/'+lang.nameComp+'.html', 'w')
-    fo.write(inventoryHead)
+    fo.write(inventoryHead % (html.escape(lang.name) + ' &ndash; SAPhon'))
 
     # For writing to master and individual inventories simultaneously.
     def write(s):
@@ -139,8 +140,8 @@ def writeLocal(saphonData, htmlDir, loc):
         
     write('</div>\n') # Close class=entry.
 
-    fo.write('</body>\n')
+    fo.write('</body>\n</html>\n')
     fo.close()
 
-  foMaster.write('</body>\n')
+  foMaster.write('</body>\n</html>\n')
   foMaster.close()

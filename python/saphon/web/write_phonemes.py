@@ -93,5 +93,5 @@ def writeLocal(saphonData, htmlDir, loc):
     fo.write('<tr%s><td><a href="inv/%s.html">%s</a></td></tr>\n' %
       (attr, lang.nameComp, lang.name))
 
-  fo.write('</table></div></body>\n')
+  fo.write('</table></div></body>\n</html>\n')
   fo.close()
