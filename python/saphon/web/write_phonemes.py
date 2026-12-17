@@ -28,13 +28,15 @@ def writeLocal(saphonData, htmlDir, loc):
     <?php include("header.php"); ?>
     <link rel="stylesheet" media="screen" type="text/css" href="../inv.css"/>
     <link rel="stylesheet" media="screen" type="text/css" href="../chooser.css"/>
+    <script type="text/javascript" src="https://maps.google.com/maps/api/js?v=quarterly&language=%s&key={GOOGLE_MAPS_API_KEY}"></script>
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script>
     <script type="text/javascript" src="../chooser.js"></script>
     </head>
     <body>
     <?php include("title.php"); ?>
     <?php include("nav-languages.php"); ?>
-    <div id="content">\n''')
+    <div id="content">\n''' % metalang)
   fo.write(loc.find_by_phonemes_text)
   fo.write('</div><br/>\n')
   fo.write('<div id=chooser>\n')
@@ -80,9 +82,33 @@ def writeLocal(saphonData, htmlDir, loc):
   fo.write('<span f=-3>'+loc.find_by_phonemes_fewer_phonemes+'</span>\n')
   fo.write('&nbsp;&nbsp;&nbsp;<span f=-1><b>'+loc.find_by_phonemes_reset+'</b></span></div>\n')
   fo.write('</div><br/>\n')
-  fo.write('<div id=languages>\n')
-  fo.write('<span>'+loc.find_by_phonemes_matches+':</span> <span class=key>999</span>\n')
-  fo.write('<table>\n')
+  fo.write('''
+<div class=matches id=matches>
+    <span>%s:</span> <span class=key>999</span>
+</div>
+
+<!-- Tab links -->
+<div class="tab">
+  <button class="tablinks" onclick="openCity(event, 'Language Map')" id="defaultOpen">%s</button>
+  <button class="tablinks" onclick="openCity(event, 'Language List')">%s</button>
+</div>
+
+<!-- Tab content -->
+<div id="Language Map" class="tabcontent">
+  <div id="langinfo"></div>
+  <div id="pmap"></div>
+  <div id="tooltip"></div>
+</div>
+
+<script>
+// Get the element with id="defaultOpen" and click on it
+document.getElementById("defaultOpen").click();
+</script>
+
+<div id="Language List" class="tabcontent">
+  <div id=languages>
+  <table>
+''' % (loc.find_by_phonemes_matches, loc.find_by_phonemes_map_tab, loc.find_by_phonemes_list_tab))
 
   for lang in saphonData.lang_:
     for feat in lang.feat_:
@@ -93,5 +119,5 @@ def writeLocal(saphonData, htmlDir, loc):
     fo.write('<tr%s><td><a href="inv/%s.html">%s</a></td></tr>\n' %
       (attr, lang.nameComp, lang.name))
 
-  fo.write('</table></div></body>\n</html>\n')
+  fo.write('</table></div>\n\n</div>\n\n</body>\n</html>\n')
   fo.close()

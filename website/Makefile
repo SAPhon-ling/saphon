@@ -8,6 +8,7 @@ html:
 ifdef GOOGLE_MAPS_API_KEY
 	mkdir html
 	python ../python/saphon/web/write.py ../langs html ../resources/ipa-table.txt
+	sed -i.bak -e "s/{GOOGLE_MAPS_API_KEY}/${GOOGLE_MAPS_API_KEY}/g" html/en/phonemes.php html/es/fonemas.php html/pt/fonemas.php
 	for lang in en es pt; do \
 		sed -i.bak -e "s/{GOOGLE_MAPS_API_KEY}/${GOOGLE_MAPS_API_KEY}/g" intact/$$lang/index.php; \
 	done

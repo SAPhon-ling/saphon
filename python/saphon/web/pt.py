@@ -136,5 +136,7 @@ find_by_phonemes_fewer_phonemes = "MOSTRAR MENOS FONEMAS"
 find_by_phonemes_reset = "RESET"
 
 find_by_phonemes_matches = "Correspondentes"
+find_by_phonemes_map_tab = "Mapa de línguas"
+find_by_phonemes_list_tab = "Lista de línguas"
 
 none = "nenhum"

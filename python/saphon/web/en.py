@@ -138,5 +138,7 @@ find_by_phonemes_fewer_phonemes = "SHOW FEWER PHONEMES"
 find_by_phonemes_reset = "RESET"
 
 find_by_phonemes_matches = "Matches"
+find_by_phonemes_map_tab = "Language Map"
+find_by_phonemes_list_tab = "Language List"
 
 none = "none"
