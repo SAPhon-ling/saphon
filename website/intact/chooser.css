@@ -8,6 +8,15 @@ div#chooser {
   text-align: left;
 }
 
+div#chooser2 {
+  display: inline-block;
+  border: 3px solid #ad9;
+  border-radius: 10px;
+  width: auto;
+  padding: 3pt;
+  text-align: left;
+}
+
 #chooser div.field {
   width: auto;
   padding: 3pt;
@@ -118,4 +127,84 @@ div#languages {
   min-height: 600pt;
   text-align: left;
   display: inline-block;
+}
+
+div#langtable {
+  margin-left:40px;
+  width: 60em;
+  padding: 12pt;
+  min-height: 600pt;
+  text-align: left;
+  display: inline-block;
+}
+
+#langtable span{
+  font-weight: bold;
+}
+
+#langtable td a{
+  font-weight: normal;
+  margin-right: 20pt;
+}
+
+.tableBody {
+  padding: 30pt;
+}
+/* Style the tab */
+.tab {
+  overflow: hidden;
+  border: 3px solid #ad9;
+  border-radius: 10px;
+  background-color:  #fff;
+  width: 90%;
+  margin-left: 5%
+}
+
+/* Style the buttons that are used to open the tab content */
+.tab button {
+  background-color: inherit;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+  background-color: #ddd;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+  background-color: #ad9;
+}
+
+/* Style the tab content */
+.tabcontent {
+  display: none;
+  border-top: none;
+}
+
+.matches{
+  font-weight: bold;
+  padding: 4pt;
+}
+
+#pmap{
+	margin-left: 5%;
+  margin-top: 0%;
+  margin-bottom: 50pt;
+	float:left;
+	width: 90%;
+	height: 700px;
+}
+
+textarea{
+  width: 50%;
+}
+
+div.selector{
+  width: 50%;
 }

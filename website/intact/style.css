@@ -113,7 +113,6 @@ h5{
 	height: 590px;
 }
 
-
 ul.navbar {
   display: inline-block;
   list-style: none;
@@ -192,4 +191,40 @@ table.index tr th:last-child {
   min-width: 0pt;
 }
 
-
+/* HTML marker styles */
+.price-tag {
+  align-items: center;
+  pointer-events: auto;
+  background-color: var(--color, #FFFFFF);
+  border-radius: 50%;
+  color: var(--font_color, #263238);
+  display: block;
+  font-size: var(--font_size, 14px);
+  font-weight: bold;
+  gap: 15px;
+  height: var(--size, 15px);
+  justify-content: center;
+  padding: 4px;
+  position: relative;
+  position: relative;
+  transition: all 0.3s ease-out;
+  width: var(--size, 15px);
+  z-index: 1;
+}
+.price-tag:hover {
+  z-index: 999 !important;
+}
+.price-tag::after {
+  border-left: 9px solid transparent;
+  border-right: 9px solid transparent;
+  border-top: 15px solid var(--color, #FFFFFF);
+  content: "";
+  height: 0;
+  left: 50%;
+  position: absolute;
+  bottom: -10px;
+  transform: translate(-50%, 0);
+  transition: all 0.3s ease-out;
+  width: 0;
+  /* z-index: 0; */
+}
