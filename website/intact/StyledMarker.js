@@ -181,34 +181,27 @@ function inherits(childCtor, parentCtor) {
       fore:'000000',
       starcolor:null
     },
+    // The Google Image Charts dynamic icons (chart.googleapis.com) that
+    // this function originally used have been shut down, so the pin is
+    // drawn locally as an SVG data URL instead. The starcolor option is
+    // not supported.
     getURL: function(props){
-      var _url;
-      var starcolor_=props.get('starcolor');
-      var text_=props.get('text');
+      var text_=props.get('text') || '';
       var color_=props.get('color').replace(/#/,'');
       var fore_=props.get('fore').replace(/#/,'');
-      if (starcolor_) {
-        _url = bu_ + 'd_map_xpin_letter&chld=pin_star|';
-      } else {
-        _url = bu_ + 'd_map_pin_letter&chld=';
-      }
-      if (text_) {
-        text_ = text_.substr(0,2);
-      }
-      _url+=text_+'|';
-      _url+=color_+'|';
-      _url+=fore_;
-      if (starcolor_) {
-        _url+='|'+starcolor_.replace(/#/,'');
-      }
-      return _url;
+      text_ = text_.substr(0,2).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+      var svg_ = '<svg xmlns="http://www.w3.org/2000/svg" width="21" height="34" viewBox="0 0 21 34">' +
+        '<path d="M10.5 33.5 C9 25 0.5 20 0.5 10.5 A10 10 0 0 1 20.5 10.5 C20.5 20 12 25 10.5 33.5 Z" ' +
+        'fill="#' + color_ + '" stroke="#000" stroke-width="1"/>' +
+        '<text x="10.5" y="14.5" font-family="Arial,sans-serif" font-size="' +
+        (text_.length > 1 ? 9 : 11) + '" font-weight="bold" text-anchor="middle" fill="#' +
+        fore_ + '">' + text_ + '</text></svg>';
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg_);
     },
     getShadowURL: function(props){
-      if (props.get('starcolor')) {
-        return bu_ + 'd_map_xpin_shadow&chld=pin_star';
-      } else {
-        return bu_ + 'd_map_pin_shadow';
-      }
+      // No shadow; modern Maps versions do not draw marker shadows.
+      return 'data:image/svg+xml;charset=UTF-8,' +
+        encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"/>');
     },
     getAnchor: function(props,width,height){
       return new gp_(width / 2,height);
