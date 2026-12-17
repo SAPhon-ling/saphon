@@ -9,6 +9,11 @@ Esta página detalha atualizações ao sítio web e à base de dados de SAPhon.
 </p>
 
 <p>
+Nova na versão v2.1.1 (17 de dezembro, 2026):
+Melhorias de acessibilidade
+</p>
+  
+<p>
 Nova na versão v2.1.0 (25 de agosto, 2021):
 <?php include 'updates/diff-20200728-20210825.pt.sum.html'; ?>
 </p>
