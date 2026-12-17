@@ -9,6 +9,11 @@ This page lists updates to the SAPhon dataset and SAPhon site.
 </p>
 
 <p>
+New in v2.1.1 (December 17, 2026):
+Accessibility improvements
+</p>
+  
+<p>
 New in v2.1.0 (August 25, 2021):
 <?php include 'updates/diff-20200728-20210823.en.sum.html'; ?>
 </p>
