@@ -46,10 +46,18 @@ TODO: more info on numbering
 
 ## Creating a release and publishing the website
 
-A GitHub Action that builds and publishes the public website is
-triggered whenever a release is published on GitHub. If the release is marked
-as a 'pre-release' the website is created in the prerelease location. Creating
-a draft release does not trigger the publishing action.
+A GitHub Action that builds the public website is triggered whenever a
+release is published on GitHub. The action does not copy the website to the
+web server. Instead it pushes the generated files to a branch of this
+repository, and the web server is updated by pulling that branch:
+
+* a release is pushed to the `website` branch;
+* a release marked as a 'pre-release' is pushed to the `website-prerelease`
+  branch.
+
+Each run replaces the branch with a single new commit that is unrelated to the
+previous one, so pull it with `--rebase --allow-unrelated-histories` (see the
+steps below). Creating a draft release does not trigger the publishing action.
 
 These are the recommended steps for creating a release and publishing the
 public website, using branch `master`:
@@ -79,6 +87,11 @@ preceding step in the changelog.
    * Click the 'Publish release' button.
 1. Verify that the publishing action succeeded by reviewing the GitHub
 Actions build logs.
+1. Update the prerelease website on the web server. In the checkout of the
+`website-prerelease` branch that serves the prerelease site, run:
+   ```bash
+   git pull origin website-prerelease --rebase --allow-unrelated-histories
+   ```
 1. Review the
 ['prerelease' website](https://linguistics.berkeley.edu/saphon-prerelease)
 by visiting the site in your web browser. Be sure to check that the release
@@ -93,10 +106,18 @@ sense. One way to delete the release is to visit the
 [releases page](https://github.com/levmichael/saphon/releases), click on the
 release name, then click on the 'Delete' button. Next visit the [tags page](https://github.com/levmichael/saphon/tags), click on the corresponding tag name, then click on the 'Delete' button to delete the tag.***
 1. If the prerelease website is satisfactory, edit the release on GitHub and
-remove the 'pre-release' qualifier. This will trigger the publish action for
-the [public website](https://linguistics.berkeley.edu/saphon).
+remove the 'pre-release' qualifier. This will trigger the publish action,
+which pushes the site to the `website` branch. When the action has succeeded,
+update the [public website](https://linguistics.berkeley.edu/saphon) on the web
+server. In the checkout of the `website` branch that serves the public site,
+run:
+   ```bash
+   git pull origin website --rebase --allow-unrelated-histories
+   ```
 
 See the file [`.github/workflows/publish_to_webserver.yaml`](../.github/workflows/publish_to_webserver.yaml)
-file for details on configuring the publishing action. Several GitHub
-secrets must be set in order to provide environment variables used by the
-publishing action.
+file for details on configuring the publishing action. The
+`GOOGLE_MAPS_API_KEY` GitHub secret must be set (see
+[Google Maps API Key](#google-maps-api-key)). The action pushes to the
+website branches with the workflow's own `GITHUB_TOKEN`, so no other secrets
+are needed.
