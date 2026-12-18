@@ -88,6 +88,10 @@ async function initialize(pglang) {
   const map = new Map(map_div, myOptions);
   var langinfo = document.getElementById("langinfo");
   var tooltip = document.getElementById("tooltip");
+
+  // get URL parameter c
+  var parm_c = decodeURIComponent((new RegExp('[?|&]c=' + '([^&;]+?)(&|#|;|$)')
+    .exec(location.search)||[,""])[1].replace(/\+/g, '%20'))||null;
   otherfamilies = {}
 
   downloadUrl("../lang.xml", function(data) {
@@ -132,6 +136,10 @@ async function initialize(pglang) {
           position: point,
           content: newPin,
         });
+        if (parm_c != null && parm_c == iso_code) {
+          map.panTo(point);
+          map.setZoom(9);
+        }
         marker.addListener('click', () => {
           if(metadown) {
               window.open(link);
