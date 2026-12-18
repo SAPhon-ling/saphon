@@ -74,6 +74,7 @@ notes = 'notas'
 bibliography = 'bibliografia'
 
 map = 'mapa'
+map_of = 'de'
 
 language_lists_text = """
 <?php include("header-title.php"); ?>

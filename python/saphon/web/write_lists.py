@@ -88,7 +88,7 @@ def writeLocal(saphonData, htmlDir, loc):
           fo.write('<a href="' + sortStr_[j] + altStr_[iAlt] + '.php">' + 
             column_[j] + '</a>')
         fo.write('</th>')
-      fo.write('<th></th>')
+      fo.write('<th>' + loc.map.capitalize() + '</th>')
 
       # Gather rows
       if iAlt == 1:
@@ -106,7 +106,8 @@ def writeLocal(saphonData, htmlDir, loc):
         fo.write('<td>' + ', '.join(row.iso_) + '</td>')
         fo.write('<td>' + row.familyStr + '</td>')
         fo.write('<td>' + ', '.join(row.country_) + '</td>')
-        fo.write('<td><a href="./?c=%s">%s</a></td>' % (row.iso_[0], loc.map.capitalize()))
+        fo.write('<td><a href="./?c=%s">%s<span class="visually-hidden"> %s %s</span></a></td>' %
+          (row.iso_[0], loc.map.capitalize(), loc.map_of, row.name))
 
       fo.write('</tr></table>\n')
       fo.write('</body>\n</html>\n')
