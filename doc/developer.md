@@ -90,7 +90,7 @@ Actions build logs.
 1. Update the prerelease website on the web server. In the checkout of the
 `website-prerelease` branch that serves the prerelease site, run:
    ```bash
-   git pull origin website-prerelease --rebase --allow-unrelated-histories
+   git pull origin --rebase --allow-unrelated-histories
    ```
 1. Review the
 ['prerelease' website](https://linguistics.berkeley.edu/saphon-prerelease)
@@ -112,7 +112,7 @@ update the [public website](https://linguistics.berkeley.edu/saphon) on the web
 server. In the checkout of the `website` branch that serves the public site,
 run:
    ```bash
-   git pull origin website --rebase --allow-unrelated-histories
+   git pull origin --rebase --allow-unrelated-histories
    ```
 
 See the file [`.github/workflows/publish_to_webserver.yaml`](../.github/workflows/publish_to_webserver.yaml)
