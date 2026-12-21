@@ -2,7 +2,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5>Contribuya</h5>
+<h2>Contribuya</h2>
 
 Estamos dedicados a mejorar el alcance y la precisión de la base de datos de SAPhon y por lo tanto nos interesa incorporar nuevos datos o correcciones sugeridas por expertos en las lenguas y familias lingüísticas relevantes. Estamos interesados en cualquier sugerencia que pueda mejorar la base de datos, desde la incorporación de datos, a la corrección de inventarios que aporte a la exactitud de la nomenclatura de los inventarios e información sobre su localización. Mas adelante proveemos más información para incorporaciones  y correcciones.
 </p>

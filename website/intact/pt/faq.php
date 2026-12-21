@@ -3,7 +3,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Perguntas frequentes (FAQ) </h5>
+<h2> Perguntas frequentes (FAQ) </h2>
 
 <ol>
 <li>

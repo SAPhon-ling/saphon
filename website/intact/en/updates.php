@@ -3,7 +3,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Updates </h5>
+<h2> Updates </h2>
 
 <p>
 This page lists updates to the SAPhon dataset and SAPhon site.

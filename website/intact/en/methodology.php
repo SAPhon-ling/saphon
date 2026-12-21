@@ -3,7 +3,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Methodology </h5>
+<h2> Methodology </h2>
 
 The phonological inventories that comprise the SAPhon dataset were compiled by harvesting the inventories from extant publications or by obtaining unpublished inventories from linguists who have worked on the languages in question. Although this process is in principle simple, several issues arise that yield complications. Our goal here is to describe these complications and how we handle them, since our judgments in such cases may introduce errors into the dataset. We encourage specialists who notice errors in the dataset to contact us to propose <a href="contribute.php">corrections</a>.
 </p>

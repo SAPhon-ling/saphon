@@ -2,7 +2,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Acknowledgements </h5>
+<h2> Acknowledgements </h2>
 
 Our greatest thanks go to the many speakers of South American indigenous languages who have dedicated considerable time and effort to share their knowledge of the languages they speak with linguists from many parts of the world. Without these speakers' commitment, patience, and good will, the study of these important languages would be impossible.
 </p>

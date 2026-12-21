@@ -82,7 +82,7 @@ language_lists_text = """
 <?php include("nav-languages.php"); ?>
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Listas de Línguas </h5>
+<h2> Listas de Línguas </h2>
 <p>
 Para facilitar a procura do inventário que lhe interesse, a
 informação da tabela pode ser organizada segundo o nome da
@@ -122,7 +122,7 @@ language_lists_show_alternates = (
 find_by_phonemes_phonemes = "fonemas"
 
 find_by_phonemes_text = """
-<h5>Encontrar língua por fonemas</h5>
+<h2>Encontrar língua por fonemas</h2>
 <p>Com este instrumento de procura, pode encontrar línguas por especificar quais  fonemas são presentes nos seus inventários fonológicos e/ou por especificar quais       fonemas são ausentes dos seus inventários.</p>
 
 <p>Para incluir fonemas num inventário, ou para excluí-los, clique na tabela      abaixo. Para incluir um fonema particular no inventário, clique no símbolo apropriado   do AFI na tabela abaixo para que vire azul, como assim: <span class="demo yes">t</     span>. Para excluir um fonema particular do inventário, clique no símbolo apropriado do AFI duas vezes para que vire vermelho, como assim: <span class="demo no">t</span>.      Clicar em um símbolo do AFI uma terceira vez vai excluí-lo completamente da seleção.    Observe também que pode clicar no botão RESET na quina esquerda para baixo da tabela    para excluir todos os símbolos.</p>

@@ -4,7 +4,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Cite </h5>
+<h2> Cite </h2>
 
 In order to cite the SAPhon dataset or site as a whole, we recommend the following citation (with the appropriate version number). 
 <blockquote>

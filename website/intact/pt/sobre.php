@@ -3,7 +3,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5>Sobre SAPhon</h5>
+<h2>Sobre SAPhon</h2>
 
 A base de dados de SAPhon atualmente inclui inventários de <?=$n_lang?> línguas e variedades.
 </p>

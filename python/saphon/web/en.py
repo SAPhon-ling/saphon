@@ -82,7 +82,7 @@ language_lists_text = """
 <?php include("nav-languages.php"); ?>
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Language Lists </h5>
+<h2> Language Lists </h2>
 <p>
 The table below can be sorted by Language name, Language code, Family,
 or Country, to facilitate locating the inventory that interests
@@ -122,7 +122,7 @@ language_lists_show_alternates = (
 find_by_phonemes_phonemes = "phonemes"
 
 find_by_phonemes_text = """
-<h5>Find language by phonemes</h5>
+<h2>Find language by phonemes</h2>
 <p>This search tool allows you to find languages by specifying which phonemes are present in their phonological inventories and/or by specifying phonemes which phonemes  are absent from their inventories.</p>
 
 <p>To include phonemes in an inventory, or to exclude them, click on the chart    below.  To include a particular phoneme in the inventory, click on the appropriate IPA  symbol in the chart below, so that it turns blue, like this: <span class="demo yes">t</span>.  To exclude a particular phoneme from the inventory, click on the appropriate    IPA symbol twice, so that it turns red, like this: <span class="demo no">t</span>.      Clicking on an IPA symbol a third time will deselect it entirely. Note also that you    can click on the RESET label in the lower right hand corner of the table to deselect    all symbols.</p>

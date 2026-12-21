@@ -2,7 +2,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Contribute </h5>
+<h2> Contribute </h2>
 
 We are dedicated to improving the comprehensiveness and accuracy of the SAPhon dataset, and are therefore very interested in incorporating additions and corrections suggested by experts in particular languages or language families. We are interested in any suggestions to improve the dataset, from the addition and correction of inventories to more accurate name and location information. Please see below for information relevant to particular types of additions or corrections.
 </p>

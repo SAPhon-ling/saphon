@@ -1,7 +1,7 @@
 <?php include("../saphon.php")?>
 <a class="skip-link" href="#main">Saltar al contenido principal</a>
 <div id="box">
-<h4><a href=".">Inventarios Fonológicos Suramericanos (SAPhon&nbsp;v<?=$version?>)</a></h4>
+<h1><a href=".">Inventarios Fonológicos Suramericanos (SAPhon&nbsp;v<?=$version?>)</a></h1>
 &nbsp;
 <div id="lang">
 [<a href="../en">ENGLISH</a>]

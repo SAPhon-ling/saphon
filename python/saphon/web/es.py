@@ -82,7 +82,7 @@ language_lists_text = """
 <?php include("nav-languages.php"); ?>
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Listas de Lenguas </h5>
+<h2> Listas de Lenguas </h2>
 <p>
 Para facilitar la búsqueda del inventario que le interese, la
 información de la tabla puede ser organizada a partir del nombre
@@ -122,7 +122,7 @@ language_lists_show_alternates = (
 find_by_phonemes_phonemes = "fonemas"
 
 find_by_phonemes_text = """
-<h5>Encuentre lenguas mediante fonemas</h5>
+<h2>Encuentre lenguas mediante fonemas</h2>
 Esta herramienta para búsquedas le permite encontrar lenguas por
 medio de la especificación de fonemas en los respectivos inventarios
 fonológicos y/o la especificación de lenguas cuyos fonemas se

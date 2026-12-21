@@ -4,7 +4,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5>Citar</h5>
+<h2>Citar</h2>
 
 Para citar este sitio web, o un grupo de datos contenidos en él, recomendamos la siguente rúbrica de citación (favor añadir el número de versión correspondiente):
 

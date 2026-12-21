@@ -3,7 +3,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> Actualizaciones </h5>
+<h2> Actualizaciones </h2>
 
 <p>
 Esta página detalla actualizaciones al sitio web y a la base de datos de SAPhon.

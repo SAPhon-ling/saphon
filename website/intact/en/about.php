@@ -3,7 +3,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5> About </h5>
+<h2> About </h2>
 The SAPhon database currently includes inventories for <?=$n_lang?> languages and varieties.
 </p>
 The principal purpose of the SAPhon site is to share data regarding the phonological inventories of South American indigenous languages for purposes of linguistic research and education. Phonological inventories of specific languages can be accessed using the <a href=".">map browse</a> function, the <a href="lists.php">sortable name table</a>, or the <a href="phonemes.php">phoneme search</a> function.

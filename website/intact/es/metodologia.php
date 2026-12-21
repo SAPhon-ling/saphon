@@ -3,7 +3,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5>Metodología</h5>
+<h2>Metodología</h2>
 
 Los inventarios fonológicos de SAPhon fueron recopilados minando datos de publicaciones existentes o de inventarios inéditos de lingüistas que han trabajado en las lenguas pertinentes. A pesar de la aparente sencillez de esta tarea, hay varios asuntos que pueden generar algunas dificultades. Nuestra meta aquí es describir las complicaciones y explicar como las enfrentamos ya que que algunas decisiones conllevan determinaciones que podrían afectar la corrección de la base de datos. Queremos alentar a aquellos especialistas que detecten errores en la base de datos a que nos contacten para proponer <a href="contribuya.php">correcciones</a>.
 </p>

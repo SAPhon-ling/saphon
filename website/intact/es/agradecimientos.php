@@ -3,7 +3,7 @@
 
 <main id="main" tabindex="-1">
 <div id="content">
-<h5>Agradecimientos</h5>
+<h2>Agradecimientos</h2>
 
 Nuestro más profundo agradecimiento va dirigido a todos los hablantes de lenguas indígenas de Sur América los cuales han invertido mucho tiempo y esfuerzo para  compartir sus lenguas con lingüistas de todas partes del mundo. El estudio de estas importantes lenguas sería imposible sin la dedicación, paciencia y buena voluntad de sus hablantes. 
 </p>
