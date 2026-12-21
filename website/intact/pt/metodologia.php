@@ -1,6 +1,7 @@
 <?php include("header-title.php"); ?>
 <?php include("nav-about.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5>Metodologia</h5>
 
@@ -19,5 +20,6 @@ Segundo, pode encontrar-se ambiguidades na maneira em que se descreve ou se anal
 </div>		
 </div>
 
+</main>
 </body>
 </html>

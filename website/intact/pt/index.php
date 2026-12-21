@@ -21,9 +21,11 @@
 </div>
 
 
+<main id="main" tabindex="-1">
 <div id="langinfo"></div> 
 <div id="map"></div> 
 <div id="tooltip"></div>
 
+</main>
 </body>
 </html>

@@ -1,5 +1,6 @@
 <?php include("header-title.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5>Contribuya</h5>
 
@@ -27,5 +28,6 @@ A la hora de considerar una correción a la localización de una lengua, por fav
 </div>		
 </div>
 
+</main>
 </body>
 </html>

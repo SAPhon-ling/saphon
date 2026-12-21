@@ -1,5 +1,6 @@
 <?php include("header-title.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5> Contribute </h5>
 
@@ -24,5 +25,6 @@ When considering suggesting a correction to the location of a language, please k
 </div>		
 </div>
 
+</main>
 </body>
 </html>

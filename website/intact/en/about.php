@@ -1,6 +1,7 @@
 <?php include("header-title.php"); ?>
 <?php include("nav-about.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5> About </h5>
 The SAPhon database currently includes inventories for <?=$n_lang?> languages and varieties.
@@ -17,5 +18,6 @@ The Spanish and Portuguese versions of the site were translated by Marilola Pér
 </div>		
 </div>
 
+</main>
 </body>
 </html>

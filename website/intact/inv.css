@@ -86,3 +86,17 @@ div.value p.private {
 
 /* tr:nth-child(even) {background: #eee} */
 div.fam { font: 15pt Verdana; margin: 6pt 0pt 0pt 0pt }
+
+/* Skip link: hidden until it receives keyboard focus. */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 1000;
+  background: #fff;
+  color: #000;
+  padding: .5rem;
+}

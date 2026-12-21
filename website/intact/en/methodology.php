@@ -1,6 +1,7 @@
 <?php include("header-title.php"); ?>
 <?php include("nav-about.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5> Methodology </h5>
 
@@ -15,5 +16,6 @@ Note that we have not attempted to create phonological inventories in cases of l
 </div>		
 </div>
 
+</main>
 </body>
 </html>

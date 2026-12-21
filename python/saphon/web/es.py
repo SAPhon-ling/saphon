@@ -74,11 +74,13 @@ notes = 'notas'
 bibliography = 'bibliografía'
  
 map = 'mapa'
+skip_to_main = 'Saltar al contenido principal'
 map_of = 'de'
 
 language_lists_text = """
 <?php include("header-title.php"); ?>
 <?php include("nav-languages.php"); ?>
+<main id="main" tabindex="-1">
 <div id="content">
 <h5> Listas de Lenguas </h5>
 <p>

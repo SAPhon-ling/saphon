@@ -36,6 +36,7 @@ def writeLocal(saphonData, htmlDir, loc):
     <body>
     <?php include("title.php"); ?>
     <?php include("nav-languages.php"); ?>
+    <main id="main" tabindex="-1">
     <div id="content">\n''' % metalang)
   fo.write(loc.find_by_phonemes_text)
   fo.write('</div><br/>\n')
@@ -119,5 +120,5 @@ document.getElementById("defaultOpen").click();
     fo.write('<tr%s><td><a href="inv/%s.html">%s</a></td></tr>\n' %
       (attr, lang.nameComp, lang.name))
 
-  fo.write('</table></div>\n\n</div>\n\n</body>\n</html>\n')
+  fo.write('</table></div>\n\n</div>\n\n</main>\n</body>\n</html>\n')
   fo.close()

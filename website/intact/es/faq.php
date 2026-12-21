@@ -1,6 +1,7 @@
 <?php include("header-title.php"); ?>
 <?php include("nav-about.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5> Preguntas frecuentes (FAQ) </h5>
 
@@ -67,5 +68,6 @@ Existen inventarios fonológicos de la mayoría de las lenguas que han sido obje
 </div>		
 </div>
 
+</main>
 </body>
 </html>

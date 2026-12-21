@@ -1,6 +1,7 @@
 <?php include("header-title.php"); ?>
 <?php include("nav-about.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5> Actualizaciones </h5>
 
@@ -64,5 +65,6 @@ Nuevo en v1.0.1 (24 de mayo, 2012):
 </div>		
 </div>
 
+</main>
 </body>
 </html>

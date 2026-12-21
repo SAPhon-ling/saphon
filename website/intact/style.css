@@ -241,3 +241,17 @@ table.index tr th:last-child {
   white-space: nowrap !important;
   border: 0 !important;
 }
+
+/* Skip link: hidden until it receives keyboard focus. */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 1000;
+  background: #fff;
+  color: #000;
+  padding: .5rem;
+}

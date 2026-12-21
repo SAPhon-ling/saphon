@@ -1,5 +1,6 @@
 <?php include("header-title.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5> Acknowledgements </h5>
 
@@ -11,5 +12,6 @@ In addition, a number of colleagues have assisted in the collection of phonologi
 </div>		
 </div>
 
+</main>
 </body>
 </html>

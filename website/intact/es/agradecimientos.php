@@ -1,6 +1,7 @@
 <?php include("header-title.php"); ?>
 
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5>Agradecimientos</h5>
 
@@ -16,5 +17,6 @@ Además, muchos colegas han asistido en la recopilación de inventarios fonológ
 </div>		
 </div>
 
+</main>
 </body>
 </html>

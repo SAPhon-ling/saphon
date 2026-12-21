@@ -71,7 +71,9 @@ def writeLocal(saphonData, htmlDir, loc):
   <link rel="stylesheet" type="text/css" href="../../inv.css" />
   </head>
   <body>
-  """ % metalang
+  <a class="skip-link" href="#main">%s</a>
+  <main id="main" tabindex="-1">
+  """ % (metalang, loc.skip_to_main)
 
   # Create a file for our own use that contains all inventories.
   foMaster = open(htmlDir+'/'+metalang+'/inv/master.html', 'w')
@@ -140,8 +142,8 @@ def writeLocal(saphonData, htmlDir, loc):
         
     write('</div>\n') # Close class=entry.
 
-    fo.write('</body>\n</html>\n')
+    fo.write('</main>\n</body>\n</html>\n')
     fo.close()
 
-  foMaster.write('</body>\n</html>\n')
+  foMaster.write('</main>\n</body>\n</html>\n')
   foMaster.close()

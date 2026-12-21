@@ -1,6 +1,7 @@
 <?php include("header-title.php"); ?>
 <?php include("nav-about.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5> Frequently Asked Questions </h5>
 
@@ -61,5 +62,6 @@ If you believe that there is a compelling reason to change the point we selected
 </div>		
 </div>
 
+</main>
 </body>
 </html>

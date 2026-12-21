@@ -2,6 +2,7 @@
 <?php include("header-title.php"); ?>
 <?php include("nav-about.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5>Citar</h5>
 
@@ -23,5 +24,6 @@ Se você consultar a fonte original na qual baseamos o inventário apresentado n
 </div>		
 </div>
 
+</main>
 </body>
 </html>

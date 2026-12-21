@@ -1,6 +1,7 @@
 <?php include("header-title.php"); ?>
 <?php include("nav-about.php"); ?>
 
+<main id="main" tabindex="-1">
 <div id="content">
 <h5>Sobre SAPhon</h5>
 
@@ -20,5 +21,6 @@ A base de dados de SAPhon e o sitio web são mantidos por <a href="http://lingui
 </div>		
 </div>
 
+</main>
 </body>
 </html>
