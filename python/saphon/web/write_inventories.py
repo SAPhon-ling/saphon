@@ -1,4 +1,5 @@
 import html
+from write_saphon_php import VERSION
 from collections import *
 from saphon.io import *
 from saphon.web.optimize_layout import *
@@ -68,12 +69,12 @@ def writeLocal(saphonData, htmlDir, loc):
   <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
   <title>%%s</title>
-  <link rel="stylesheet" type="text/css" href="../../inv.css" />
+  <link rel="stylesheet" type="text/css" href="../../inv.css?v=%s" />
   </head>
   <body>
   <a class="skip-link" href="#main">%s</a>
   <main id="main" tabindex="-1">
-  """ % (metalang, loc.skip_to_main)
+  """ % (metalang, VERSION, loc.skip_to_main)
 
   # Create a file for our own use that contains all inventories.
   foMaster = open(htmlDir+'/'+metalang+'/inv/master.html', 'w')

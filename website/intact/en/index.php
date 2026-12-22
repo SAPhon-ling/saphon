@@ -3,7 +3,7 @@
   <script type="text/javascript" src="https://maps.google.com/maps/api/js?v=quarterly&language=en&key={GOOGLE_MAPS_API_KEY}"></script>
   <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
   <script src="https://developers.google.com/maps/documentation/javascript/examples/markerclusterer/markerclusterer.js"></script>
-  <script type="text/javascript" src="../map.js"></script>
+  <script type="text/javascript" src="../map.js?v=<?=$version?>"></script>
 
   <script type="text/javascript">
     const translation = {

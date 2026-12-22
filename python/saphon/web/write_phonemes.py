@@ -26,12 +26,12 @@ def writeLocal(saphonData, htmlDir, loc):
   fo = open(htmlDir+'/'+metalang+'/'+filename+'.php', 'w')
   fo.write('''
     <?php include("header.php"); ?>
-    <link rel="stylesheet" media="screen" type="text/css" href="../inv.css"/>
-    <link rel="stylesheet" media="screen" type="text/css" href="../chooser.css"/>
+    <link rel="stylesheet" media="screen" type="text/css" href="../inv.css?v=<?=$version?>"/>
+    <link rel="stylesheet" media="screen" type="text/css" href="../chooser.css?v=<?=$version?>"/>
     <script type="text/javascript" src="https://maps.google.com/maps/api/js?v=quarterly&language=%s&key={GOOGLE_MAPS_API_KEY}"></script>
     <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script>
-    <script type="text/javascript" src="../chooser.js"></script>
+    <script type="text/javascript" src="../chooser.js?v=<?=$version?>"></script>
     </head>
     <body>
     <?php include("title.php"); ?>

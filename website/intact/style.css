@@ -255,3 +255,8 @@ table.index tr th:last-child {
   color: #000;
   padding: .5rem;
 }
+
+/* Landmark wrappers in the page header; inline so the layout is unchanged. */
+#box header, #box nav {
+  display: inline;
+}
